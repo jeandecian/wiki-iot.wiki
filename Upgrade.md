@@ -1,5 +1,3 @@
-## Upgrade
-
 ### Preparation
 
 Put the wiki on read-only mode by uncommenting the following line in `LocalSettings.php`.
